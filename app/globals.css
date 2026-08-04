@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;600;700;800&display=swap');
 @import "tailwindcss";
 
 :root{--navy:#003b87;--cyan:#008cc2;--ink:#1e293b;--muted:#64748b;--pale:#f4f7fa;--line:#dce7f0;--shadow:0 10px 30px rgba(0,59,135,.05)}
@@ -26,3 +26,5 @@
   .report-top .logo-image{width:92px}
   .report-top .business-label{font-size:6px}
 }
+
+body{font-family:"Zen Kaku Gothic New",sans-serif}
