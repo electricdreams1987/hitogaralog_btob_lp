@@ -14,19 +14,16 @@ const reasons = [
     no: "01",
     title: "やり抜く力・誠実性を\n行動データで可視化",
     text: "3ヶ月間の学習データ（課題提出率、継続日数、修正対応力など）を「ヒトガラスコア」として記録。本人の自己アピールではなく、客観的な行動ログに基づく誠実性を事前に把握できます。",
-    icon: "↗",
   },
   {
     no: "02",
     title: "実務に直結する\n実践スキルを習得済み",
     text: "Excel、Word、PowerPointの基本操作から、生成AIの活用、ビジネスマナーまで、実務ですぐに活かせるカリキュラムを履修。各コースの成績評価（S〜C評価）も確認可能です。",
-    icon: "✓",
   },
   {
     no: "03",
     title: "学習継続率91％を誇る\n環境で育まれた意欲",
     text: "途中で挫折してしまう人も多い中、学習継続率91％という高い完走率を誇るカリキュラムで学んでいます。最後までやり抜く習慣が身についた人材だから安心です。",
-    icon: "91",
   },
 ];
 
@@ -109,8 +106,8 @@ export default function Home() {
 
       <section className="section reasons">
         <div className="container">
-          <div className="section-head split-head"><div><p className="section-kicker">WHY HITOGARALOG</p><h2>「本当の姿」を、<br />行動データから。</h2></div><p>ヒトガラログは、学習のプロセスを行動データとして蓄積することで、面接だけでは判断できない受講生の「本当の姿」をお伝えします。</p></div>
-          <div className="reason-grid">{reasons.map((reason) => <article className="reason-card" key={reason.no}><span className="reason-no">{reason.no}</span><div className="reason-icon">{reason.icon}</div><h3>{reason.title.split("\n").map((line) => <span key={line}>{line}<br /></span>)}</h3><p>{reason.text}</p></article>)}</div>
+          <div className="section-head split-head"><div><p className="section-kicker">WHY HITOGARALOG</p><h2 className="reason-heading">「本当の姿」を、行動データから。</h2></div><p>ヒトガラログは、学習のプロセスを行動データとして蓄積することで、面接だけでは判断できない受講生の「本当の姿」をお伝えします。</p></div>
+          <div className="reason-grid">{reasons.map((reason) => <article className="reason-card" key={reason.no}><span className="reason-no">{reason.no}</span><h3>{reason.title.split("\n").map((line) => <span key={line}>{line}<br /></span>)}</h3><p>{reason.text}</p></article>)}</div>
         </div>
       </section>
 
