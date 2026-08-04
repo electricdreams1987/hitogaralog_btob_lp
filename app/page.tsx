@@ -40,6 +40,14 @@ const faqs = [
   ["相談から実際の面談までどのくらいの期間がかかりますか？", "お問い合わせ内容のヒアリング後、条件に合う候補者のヒトガラレポートをご用意し、スムーズにご紹介が可能です。"],
 ];
 
+const navLinks = [
+  ["採用のお悩み", "#challenges"],
+  ["選ばれる理由", "#reasons"],
+  ["レポート", "#report"],
+  ["ご利用の流れ", "#flow"],
+  ["よくある質問", "#faq"],
+];
+
 function Arrow() {
   return <span aria-hidden="true" className="arrow">→</span>;
 }
@@ -66,11 +74,20 @@ function Radar({ compact = false }: { compact?: boolean }) {
 
 export default function Home() {
   const [openFaq, setOpenFaq] = useState(0);
+  const [menuOpen, setMenuOpen] = useState(false);
 
   return (
     <main id="top">
       <header className="site-header">
-        <div className="header-inner"><Logo /><a className="header-cta" href="#contact">お問い合わせ <Arrow /></a></div>
+        <div className="header-inner">
+          <Logo />
+          <nav className="desktop-nav" aria-label="メインメニュー">{navLinks.map(([label, href]) => <a key={href} href={href}>{label}</a>)}</nav>
+          <div className="header-actions">
+            <a className="header-cta" href="#contact">お問い合わせ <Arrow /></a>
+            <button className={`menu-toggle ${menuOpen ? "open" : ""}`} type="button" aria-label="メニューを開閉" aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}><span /><span /><span /></button>
+          </div>
+        </div>
+        <nav className={`mobile-nav ${menuOpen ? "open" : ""}`} aria-label="スマートフォンメニュー">{navLinks.map(([label, href]) => <a key={href} href={href} onClick={() => setMenuOpen(false)}>{label}<span>→</span></a>)}<a className="mobile-contact" href="#contact" onClick={() => setMenuOpen(false)}>お問い合わせ<span>→</span></a></nav>
       </header>
 
       <section className="hero">
@@ -96,7 +113,7 @@ export default function Home() {
         <div className="trust-strip"><span>BEHAVIOR DATA</span><span>LEARNING PROCESS</span><span>TRUSTED TALENT</span></div>
       </section>
 
-      <section className="section concerns">
+      <section className="section concerns" id="challenges">
         <div className="container">
           <div className="section-head centered"><p className="section-kicker">CHALLENGES</p><h2>採用活動や組織づくりにおいて、<br />このような課題を感じていませんか？</h2></div>
           <div className="concern-grid">{concerns.map((item, i) => <article className="concern-card" key={item}><span className="check">✓</span><small>0{i + 1}</small><p>{item}</p></article>)}</div>
@@ -104,7 +121,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section reasons">
+      <section className="section reasons" id="reasons">
         <div className="container">
           <div className="section-head split-head"><div><p className="section-kicker">WHY HITOGARALOG</p><h2 className="reason-heading">「本当の姿」を、行動データから。</h2><p className="reason-description">ヒトガラログは、学習のプロセスを行動データとして蓄積することで、面接だけでは判断できない受講生の「本当の姿」をお伝えします。</p></div></div>
           <div className="reason-grid">{reasons.map((reason) => <article className="reason-card" key={reason.no}><span className="reason-no">{reason.no}</span><h3>{reason.title.split("\n").map((line) => <span key={line}>{line}<br /></span>)}</h3><p>{reason.text}</p></article>)}</div>
@@ -129,17 +146,17 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section flow">
+      <section className="section flow" id="flow">
         <div className="container"><div className="section-head centered"><p className="section-kicker">HOW IT WORKS</p><h2>ご活用の流れ</h2><p>貴社の課題や状況に合わせて柔軟に対応いたします</p></div><div className="steps">{steps.map(([title, text], i) => <article className="step" key={title}><span className="step-label">STEP {String(i + 1).padStart(2, "0")}</span><div className="step-number">{i + 1}</div><h3>{title}</h3><p>{text}</p>{i < steps.length - 1 && <span className="step-arrow" aria-hidden="true">→</span>}</article>)}</div></div>
       </section>
 
-      <section className="section faq">
+      <section className="section faq" id="faq">
         <div className="container faq-grid"><div className="faq-title"><p className="section-kicker">FAQ</p><h2>よくあるご質問</h2><p>ご不明な点がございましたら、<br />お気軽にお問い合わせください。</p><a href="#contact">お問い合わせはこちら <Arrow /></a></div><div className="faq-list">{faqs.map(([q, a], i) => { const open = openFaq === i; return <article className={`faq-item ${open ? "open" : ""}`} key={q}><button onClick={() => setOpenFaq(open ? -1 : i)} aria-expanded={open}><span className="q-mark">Q</span><strong>{q}</strong><span className="toggle">{open ? "−" : "+"}</span></button><div className="answer-wrap"><div className="answer"><span className="a-mark">A</span><p>{a}</p></div></div></article>; })}</div></div>
       </section>
 
       <section className="closing" id="contact"><div className="closing-orb o1" /><div className="closing-orb o2" /><div className="container closing-inner"><p className="section-kicker light">CONTACT</p><h2>履歴書だけでは見えてこない、<br />候補者の「真の魅力」を見つけませんか？</h2><p>貴社の採用課題や求める人物像にあわせて、<br className="desktop" />個別に最適なご提案をいたします。</p><a className="closing-btn" href="mailto:contact@example.com">まずはお気軽にお問い合わせください <Arrow /></a><small>ご相談・お見積もりは無料です</small></div></section>
 
-      <footer><div className="container footer-inner"><Logo /><p>人柄とデータで、採用の未来を変える。</p><small>© 2026 ヒトガラログ for Business</small></div></footer>
+      <footer><div className="container footer-inner"><div className="footer-brand"><Logo /><p>人柄とデータで、採用の未来を変える。</p></div><nav className="footer-nav" aria-label="フッターメニュー">{navLinks.map(([label, href]) => <a key={href} href={href}>{label}</a>)}<a href="#contact">お問い合わせ</a></nav><small>© 2026 ヒトガラログ for Business</small></div></footer>
     </main>
   );
 }
