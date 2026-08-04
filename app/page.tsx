@@ -106,7 +106,7 @@ export default function Home() {
 
       <section className="section reasons">
         <div className="container">
-          <div className="section-head split-head"><div><p className="section-kicker">WHY HITOGARALOG</p><h2 className="reason-heading">「本当の姿」を、行動データから。</h2></div><p>ヒトガラログは、学習のプロセスを行動データとして蓄積することで、面接だけでは判断できない受講生の「本当の姿」をお伝えします。</p></div>
+          <div className="section-head split-head"><div><p className="section-kicker">WHY HITOGARALOG</p><h2 className="reason-heading">「本当の姿」を、行動データから。</h2><p className="reason-description">ヒトガラログは、学習のプロセスを行動データとして蓄積することで、面接だけでは判断できない受講生の「本当の姿」をお伝えします。</p></div></div>
           <div className="reason-grid">{reasons.map((reason) => <article className="reason-card" key={reason.no}><span className="reason-no">{reason.no}</span><h3>{reason.title.split("\n").map((line) => <span key={line}>{line}<br /></span>)}</h3><p>{reason.text}</p></article>)}</div>
         </div>
       </section>
