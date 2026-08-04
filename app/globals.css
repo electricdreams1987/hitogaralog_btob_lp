@@ -6,3 +6,23 @@
 @media(max-width:900px){.hero{padding-top:120px}.hero-grid{grid-template-columns:1fr;gap:42px}.hero-copy{text-align:center}.eyebrow{justify-content:center}.hero-copy .primary-btn{margin:auto}.hero-visual{height:570px;width:min(600px,100%);margin:auto}.split-head{grid-template-columns:1fr;gap:20px}.concern-grid{grid-template-columns:repeat(2,1fr)}.reason-grid{grid-template-columns:1fr}.reason-card{padding-left:34px}.report-grid{grid-template-columns:1fr;gap:65px}.report-showcase{width:min(610px,100%);margin:auto}.steps{grid-template-columns:repeat(2,1fr)}.step-arrow{display:none}.faq-grid{grid-template-columns:1fr;gap:45px}}
 @media(max-width:640px){.container{width:min(100% - 36px,1180px)}.header-inner{width:calc(100% - 30px);height:66px}.logo{gap:8px}.logo-mark{width:30px;height:29px;padding:4px}.logo strong{font-size:14px}.logo small{font-size:8px}.header-cta{padding:11px 14px;gap:8px;font-size:11px}.header-cta .arrow{display:none}.hero{padding-top:105px}.hero-grid{padding-bottom:55px;gap:38px;min-height:0}.hero h1{font-size:40px;line-height:1.4}.hero-lead{font-size:13px;line-height:1.9;text-align:left}.desktop{display:none}.achievement{width:100%;text-align:left}.achievement-no{font-size:25px}.achievement small{font-size:9px}.hero-copy .primary-btn{width:100%}.hero-visual{height:455px}.photo-frame{inset:0 5px 0 24px;border-radius:45px 10px}.score-card{width:200px;left:0;top:22px;padding:12px}.radar-compact{transform:scale(.8);transform-origin:top left;margin-bottom:-28px}.streak-card{right:-5px;bottom:42px}.submit-card{left:4px;bottom:3px}.trust-strip{gap:25px;height:48px;overflow:hidden;justify-content:flex-start;padding:0 18px;white-space:nowrap}.section{padding:72px 0}.section-head h2,.report-copy h2,.faq-title h2,.closing h2{font-size:29px}.section-kicker{margin-bottom:17px}.concern-grid{grid-template-columns:1fr;gap:12px;margin-top:35px}.concern-card{min-height:auto;padding:22px 20px;display:grid;grid-template-columns:38px 1fr;gap:15px;align-items:center}.concern-card p{margin:0;font-size:13px}.concern-card small{font-size:20px}.section-note{font-size:13px;margin-top:34px}.reason-grid{margin-top:38px}.reason-card{padding:29px 23px}.reason-no{font-size:57px}.reason-card h3{font-size:18px}.report-section{padding-top:76px}.report-showcase{padding:0}.report-showcase:before{width:300px;height:300px}.report-paper{padding:15px 14px}.report-top .logo{transform:scale(.55);width:150px}.profile-row{padding:12px 0}.report-body{grid-template-columns:1fr}.report-body .radar{height:170px;margin:-32px auto -8px}.report-stats{grid-template-columns:repeat(3,1fr)}.report-stats div{display:block;text-align:center;padding:6px 3px}.report-stats strong{display:block}.course-row{grid-template-columns:1fr auto}.report-tag{right:-7px}.report-copy{margin-top:15px}.steps{grid-template-columns:1fr;gap:25px;margin-top:38px}.step{min-height:auto}.faq-grid{gap:35px}.faq-item button{padding:21px 0}.faq-item button strong{font-size:13px}.answer{padding:0}.closing{padding:76px 0}.closing-btn{min-width:0;width:100%;padding:17px 13px;font-size:12px;gap:12px}.footer-inner{flex-wrap:wrap;gap:16px}.footer-inner p{order:3;width:100%;margin:0}.footer-inner>small{margin-left:auto;font-size:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Official Hitogaralog brand lockup */
+.logo{align-items:flex-end;gap:10px}
+.logo-image{display:block;width:174px;height:auto}
+.business-label{padding-bottom:4px;color:var(--navy);font-size:10px;font-weight:700;letter-spacing:.06em;white-space:nowrap}
+.report-top .logo{transform:none}
+.report-top .logo-image{width:118px}
+.report-top .business-label{font-size:7px;padding-bottom:2px}
+.footer-inner .logo{filter:none}
+.footer-inner .logo-image{filter:brightness(0) invert(1)}
+.footer-inner .business-label{color:#fff}
+
+@media(max-width:640px){
+  .logo{gap:6px}
+  .logo-image{width:122px}
+  .business-label{font-size:8px;padding-bottom:2px}
+  .report-top .logo{transform:none;width:auto}
+  .report-top .logo-image{width:92px}
+  .report-top .business-label{font-size:6px}
+}

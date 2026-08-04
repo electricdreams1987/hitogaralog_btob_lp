@@ -50,8 +50,8 @@ function Arrow() {
 function Logo() {
   return (
     <a className="logo" href="#top" aria-label="ヒトガラログ for Business トップへ">
-      <span className="logo-mark"><i /><i /><i /></span>
-      <span><strong>ヒトガラログ</strong><small>for Business</small></span>
+      <img className="logo-image" src="/hitogaralog_logo.svg" alt="ヒトガラログ" />
+      <span className="business-label">for Business</span>
     </a>
   );
 }
