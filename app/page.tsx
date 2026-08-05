@@ -104,7 +104,7 @@ export default function Home() {
               <span className="achievement-badge"><small>学習継続率</small><strong>91<em>％</em></strong></span>
               <span className="achievement-copy">教育プログラムを修了・<br />学習中の人材をご紹介</span>
             </div>
-            <a className="primary-btn" href="#contact">まずはお気軽にお問い合わせ <Arrow /></a>
+            <a className="primary-btn hero-partner-cta" href="#contact"><span><strong>パートナ企業募集！</strong><small>まずはお気軽にお問合せ</small></span></a>
           </div>
         </div>
         <div className="trust-strip"><span>BEHAVIOR DATA</span><span>LEARNING PROCESS</span><span>TRUSTED TALENT</span></div>
