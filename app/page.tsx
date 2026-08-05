@@ -91,23 +91,20 @@ export default function Home() {
       </header>
 
       <section className="hero">
-        <div className="hero-glow" />
+        <picture className="hero-media" aria-hidden="true">
+          <source media="(max-width: 640px)" srcSet="/main_sp.jpg" />
+          <img src="/main_pc.jpg" alt="" />
+        </picture>
         <div className="container hero-grid">
           <div className="hero-copy">
             <p className="eyebrow"><span /> HUMANITY × DATA</p>
-            <h1>これからの採用は<br /><em>「ヒトガラ」</em>から。</h1>
+            <h1><span className="hero-title-secondary">これからの採用は、<br /></span><em>「ヒトガラ」</em><span className="hero-title-secondary">から</span></h1>
             <p className="hero-lead">履歴書や1回の面接では見抜けない、日々の勤勉性や誠実さ。<br className="desktop" />学習プロセスから得られた客観的な「行動データ」で、<br className="desktop" />本当に信頼できる人材と出会える新しいサービスです。</p>
-            <div className="achievement"><span className="achievement-no">91<small>%</small></span><span><strong>学習継続率91％</strong><small>教育プログラムを修了・学習中の人材をご紹介</small></span></div>
-            <a className="primary-btn" href="#contact">まずはお気軽にお問い合わせ <Arrow /></a>
-          </div>
-          <div className="hero-visual" aria-label="ヒトガラスコアと人物のイメージ">
-            <div className="photo-frame"><img src="/hero-person.png" alt="明るいオフィスで前向きに仕事へ取り組むビジネスパーソン" /></div>
-            <div className="score-card glass-card">
-              <div className="card-heading"><span>ヒトガラスコア</span><strong>86<small>/100</small></strong></div>
-              <Radar compact />
+            <div className="achievement">
+              <span className="achievement-badge"><small>学習継続率</small><strong>91<em>％</em></strong></span>
+              <span className="achievement-copy">教育プログラムを修了・<br />学習中の人材をご紹介</span>
             </div>
-            <div className="streak-card glass-card"><span className="streak-icon">✓</span><span><small>学習継続日数</small><strong>82日</strong></span></div>
-            <div className="submit-card glass-card"><small>課題提出率</small><strong>96%</strong><div><i /></div></div>
+            <a className="primary-btn" href="#contact">まずはお気軽にお問い合わせ <Arrow /></a>
           </div>
         </div>
         <div className="trust-strip"><span>BEHAVIOR DATA</span><span>LEARNING PROCESS</span><span>TRUSTED TALENT</span></div>
@@ -131,11 +128,8 @@ export default function Home() {
       <section className="section report-section" id="report">
         <div className="container report-grid">
           <div className="report-showcase">
-            <div className="report-paper">
-              <div className="report-top"><Logo /><span>CONFIDENTIAL</span></div>
-              <div className="profile-row"><div className="avatar">H</div><div><small>CANDIDATE 024</small><strong>ヒトガラレポート</strong></div><span className="grade">A</span></div>
-              <div className="report-body"><Radar /><div className="report-stats"><div><small>学習継続率</small><strong>91%</strong></div><div><small>課題提出率</small><strong>96%</strong></div><div><small>修正完了率</small><strong>94%</strong></div></div></div>
-              <div className="course-row"><span>Excel実務</span><b>S</b><span>生成AI活用</span><b>A</b><span>ビジネスマナー</span><b>A</b></div>
+            <div className="report-image-frame">
+              <img src="/hitogarareport_sample-1.jpg" alt="ヒトガラレポートのサンプル" />
             </div>
             <span className="report-tag">SAMPLE REPORT</span>
           </div>
